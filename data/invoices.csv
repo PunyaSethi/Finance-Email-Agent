@@ -1,0 +1,13 @@
+invoice_no,client_name,client_email,amount_inr,due_date,days_overdue,follow_up_count,contact_person,payment_link_suffix,paid
+INV-2025-001,Aarav Textiles Pvt Ltd,accounts@aaravtextiles.in,25000,2026-05-06,5,0,Priya Sharma,INV-2025-001,false
+INV-2025-002,Mehta Office Supplies,finance@mehtaoffice.in,43000,2026-05-08,3,0,Rohan Mehta,INV-2025-002,false
+INV-2025-003,Bengaluru CloudWorks,ap@cloudworks.co.in,75000,2026-04-30,11,1,Nisha Rao,INV-2025-003,false
+INV-2025-004,Jaipur Retail Mart,accounts@jaipurretail.in,68000,2026-05-01,10,1,Vikram Singh,INV-2025-004,false
+INV-2025-005,Kochi Marine Foods,finance@kochimarine.in,125000,2026-04-23,18,2,Ananya Menon,INV-2025-005,false
+INV-2025-006,Nagpur Agro Traders,accounts@nagpuragro.in,98000,2026-04-24,17,2,Sanjay Kulkarni,INV-2025-006,false
+INV-2025-007,Surat Diamond Tools,billing@suratdiamondtools.in,200000,2026-04-20,21,2,Kavita Desai,INV-2025-007,false
+INV-2025-008,Hyderabad Logistics Hub,finance@hydlogistics.in,155000,2026-04-15,26,3,Farhan Ali,INV-2025-008,false
+INV-2025-009,Pune SaaS Labs,accounts@punesaaslabs.com,112000,2026-04-13,28,3,Neha Joshi,INV-2025-009,false
+INV-2025-010,Chennai Auto Components,finance@chennaiauto.in,184000,2026-04-05,36,4,Arjun Narayanan,INV-2025-010,false
+INV-2025-011,Lucknow Pharma Distributors,accounts@lucknowpharma.in,132000,2026-03-29,43,5,Saba Khan,INV-2025-011,false
+INV-2025-012,Indore Packaging Co,ap@indorepackaging.in,52000,2026-05-04,7,0,Manish Jain,INV-2025-012,true

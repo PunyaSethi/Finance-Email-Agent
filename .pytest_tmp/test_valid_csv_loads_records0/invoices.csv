@@ -1,0 +1,2 @@
+invoice_no,client_name,client_email,amount_inr,due_date,days_overdue,follow_up_count,contact_person,payment_link_suffix,paid
+INV-2025-101,Acme India,ap@acme.in,75000,2026-05-01,10,1,Priya Rao,INV-2025-101,false
